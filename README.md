@@ -177,7 +177,7 @@ Retail-Business-Analytics/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Retail-Business-Analytics.git
+git clone https://github.com/gahanad/Retail-Business-Analytics.git
 ```
 
 ### 2. Navigate to the project directory
